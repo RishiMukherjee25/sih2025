@@ -1,0 +1,66 @@
+{
+  "nav": {
+    "dashboard": "Tableau de Bord",
+    "activities": "Activités",
+    "faculty": "Faculté",
+    "portfolio": "Portefeuille",
+    "analytics": "Analyses",
+    "chat": "Chat"
+  },
+  "header": {
+    "logout": "Déconnexion",
+    "profile": "Profil",
+    "accountSettings": "Paramètres du Compte",
+    "help": "Aide"
+  },
+  "dashboard": {
+    "welcome": "Bienvenue",
+    "overview": "Voici votre aperçu des progrès académiques pour aujourd'hui.",
+    "totalActivities": "Total des Activités",
+    "completed": "Terminées",
+    "pending": "En Attente",
+    "portfolioItems": "Éléments du Portefeuille",
+    "academicProgress": "Progrès Académique",
+    "activityStatus": "Statut de l'Activité",
+    "recentActivities": "Activités Récentes",
+    "quickActions": "Actions Rapides",
+    "newActivity": "Nouvelle Activité",
+    "viewPortfolio": "Voir le Portefeuille",
+    "facultyPanel": "Panneau de la Faculté",
+    "latestPortfolio": "Dernier Portefeuille"
+  },
+  "profile": {
+    "title": "Paramètres du Profil",
+    "personalInfo": "Informations Personnelles",
+    "firstName": "Prénom",
+    "lastName": "Nom de Famille",
+    "email": "E-mail",
+    "bio": "Biographie",
+    "phone": "Téléphone",
+    "preferences": "Préférences",
+    "notifications": "Notifications par E-mail",
+    "language": "Langue Préférée",
+    "theme": "Préférence de Thème",
+    "save": "Enregistrer les Modifications",
+    "cancel": "Annuler",
+    "saved": "Profil mis à jour avec succès !"
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Une erreur s'est produite",
+    "success": "Succès",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "close": "Fermer"
+  },
+  "dashboardStudent": "Tableau de Bord Étudiant",
+  "dashboardFaculty": "Tableau de Bord Faculté",
+  "dashboardAdmin": "Tableau de Bord Admin",
+  "activities": "Activités",
+  "portfolio": "Portefeuille",
+  "analytics": "Analyses",
+  "chat": "Chat",
+  "faculty": "Faculté"
+}

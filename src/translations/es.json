@@ -1,0 +1,66 @@
+{
+  "nav": {
+    "dashboard": "Panel de Control",
+    "activities": "Actividades",
+    "faculty": "Facultad",
+    "portfolio": "Portafolio",
+    "analytics": "Análisis",
+    "chat": "Chat"
+  },
+  "header": {
+    "logout": "Cerrar Sesión",
+    "profile": "Perfil",
+    "accountSettings": "Configuración de Cuenta",
+    "help": "Ayuda"
+  },
+  "dashboard": {
+    "welcome": "Bienvenido de vuelta",
+    "overview": "Aquí está tu resumen de progreso académico para hoy.",
+    "totalActivities": "Total de Actividades",
+    "completed": "Completadas",
+    "pending": "Pendientes",
+    "portfolioItems": "Elementos del Portafolio",
+    "academicProgress": "Progreso Académico",
+    "activityStatus": "Estado de Actividad",
+    "recentActivities": "Actividades Recientes",
+    "quickActions": "Acciones Rápidas",
+    "newActivity": "Nueva Actividad",
+    "viewPortfolio": "Ver Portafolio",
+    "facultyPanel": "Panel de Facultad",
+    "latestPortfolio": "Último Portafolio"
+  },
+  "profile": {
+    "title": "Configuración de Perfil",
+    "personalInfo": "Información Personal",
+    "firstName": "Nombre",
+    "lastName": "Apellido",
+    "email": "Correo Electrónico",
+    "bio": "Biografía",
+    "phone": "Teléfono",
+    "preferences": "Preferencias",
+    "notifications": "Notificaciones por Correo",
+    "language": "Idioma Preferido",
+    "theme": "Preferencia de Tema",
+    "save": "Guardar Cambios",
+    "cancel": "Cancelar",
+    "saved": "¡Perfil actualizado exitosamente!"
+  },
+  "common": {
+    "loading": "Cargando...",
+    "error": "Ocurrió un error",
+    "success": "Éxito",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "close": "Cerrar"
+  },
+  "dashboardStudent": "Panel de Estudiante",
+  "dashboardFaculty": "Panel de Facultad",
+  "dashboardAdmin": "Panel de Administrador",
+  "activities": "Actividades",
+  "portfolio": "Portafolio",
+  "analytics": "Análisis",
+  "chat": "Chat",
+  "faculty": "Facultad"
+}

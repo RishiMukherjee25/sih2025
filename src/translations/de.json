@@ -1,0 +1,57 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "activities": "Aktivitäten",
+    "faculty": "Fakultät",
+    "portfolio": "Portfolio",
+    "analytics": "Analysen"
+  },
+  "header": {
+    "logout": "Abmelden",
+    "profile": "Profil",
+    "accountSettings": "Kontoeinstellungen",
+    "help": "Hilfe"
+  },
+  "dashboard": {
+    "welcome": "Willkommen zurück",
+    "overview": "Hier ist Ihre akademische Fortschrittsübersicht für heute.",
+    "totalActivities": "Gesamtaktivitäten",
+    "completed": "Abgeschlossen",
+    "pending": "Ausstehend",
+    "portfolioItems": "Portfolio-Elemente",
+    "academicProgress": "Akademischer Fortschritt",
+    "activityStatus": "Aktivitätsstatus",
+    "recentActivities": "Kürzliche Aktivitäten",
+    "quickActions": "Schnellaktionen",
+    "newActivity": "Neue Aktivität",
+    "viewPortfolio": "Portfolio anzeigen",
+    "facultyPanel": "Fakultätspanel",
+    "latestPortfolio": "Neueste Portfolio"
+  },
+  "profile": {
+    "title": "Profileinstellungen",
+    "personalInfo": "Persönliche Informationen",
+    "firstName": "Vorname",
+    "lastName": "Nachname",
+    "email": "E-Mail",
+    "bio": "Biografie",
+    "phone": "Telefon",
+    "preferences": "Einstellungen",
+    "notifications": "E-Mail-Benachrichtigungen",
+    "language": "Bevorzugte Sprache",
+    "theme": "Theme-Einstellung",
+    "save": "Änderungen speichern",
+    "cancel": "Abbrechen",
+    "saved": "Profil erfolgreich aktualisiert!"
+  },
+  "common": {
+    "loading": "Laden...",
+    "error": "Ein Fehler ist aufgetreten",
+    "success": "Erfolg",
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "edit": "Bearbeiten",
+    "delete": "Löschen",
+    "close": "Schließen"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "activities": "Activities",
+    "faculty": "Faculty",
+    "portfolio": "Portfolio",
+    "analytics": "Analytics",
+    "chat": "Chat"
+  },
+  "header": {
+    "logout": "Logout",
+    "profile": "Profile",
+    "accountSettings": "Account Settings",
+    "help": "Help"
+  },
+  "dashboard": {
+    "welcome": "Welcome back",
+    "overview": "Here's your academic progress overview for today.",
+    "totalActivities": "Total Activities",
+    "completed": "Completed",
+    "pending": "Pending",
+    "portfolioItems": "Portfolio Items",
+    "academicProgress": "Academic Progress",
+    "activityStatus": "Activity Status",
+    "recentActivities": "Recent Activities",
+    "quickActions": "Quick Actions",
+    "newActivity": "New Activity",
+    "viewPortfolio": "View Portfolio",
+    "facultyPanel": "Faculty Panel",
+    "latestPortfolio": "Latest Portfolio"
+  },
+  "profile": {
+    "title": "Profile Settings",
+    "personalInfo": "Personal Information",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "email": "Email",
+    "bio": "Bio",
+    "phone": "Phone",
+    "preferences": "Preferences",
+    "notifications": "Email Notifications",
+    "language": "Preferred Language",
+    "theme": "Theme Preference",
+    "save": "Save Changes",
+    "cancel": "Cancel",
+    "saved": "Profile updated successfully!"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success",
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "close": "Close"
+  },
+  "dashboardStudent": "Student Dashboard",
+  "dashboardFaculty": "Faculty Dashboard",
+  "dashboardAdmin": "Admin Dashboard",
+  "activities": "Activities",
+  "portfolio": "Portfolio",
+  "analytics": "Analytics",
+  "chat": "Chat",
+  "faculty": "Faculty"
+}

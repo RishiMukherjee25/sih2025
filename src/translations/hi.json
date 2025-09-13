@@ -1,0 +1,66 @@
+{
+  "nav": {
+    "dashboard": "डैशबोर्ड",
+    "activities": "गतिविधियाँ",
+    "faculty": "संकाय",
+    "portfolio": "पोर्टफोलियो",
+    "analytics": "विश्लेषण",
+    "chat": "चैट"
+  },
+  "header": {
+    "logout": "लॉग आउट",
+    "profile": "प्रोफ़ाइल",
+    "accountSettings": "खाता सेटिंग्स",
+    "help": "मदद"
+  },
+  "dashboard": {
+    "welcome": "वापसी पर स्वागत है",
+    "overview": "यहाँ आज के लिए आपकी शैक्षणिक प्रगति का अवलोकन है।",
+    "totalActivities": "कुल गतिविधियाँ",
+    "completed": "पूर्ण",
+    "pending": "लंबित",
+    "portfolioItems": "पोर्टफोलियो आइटम",
+    "academicProgress": "शैक्षणिक प्रगति",
+    "activityStatus": "गतिविधि स्थिति",
+    "recentActivities": "हाल की गतिविधियाँ",
+    "quickActions": "त्वरित कार्य",
+    "newActivity": "नई गतिविधि",
+    "viewPortfolio": "पोर्टफोलियो देखें",
+    "facultyPanel": "संकाय पैनल",
+    "latestPortfolio": "नवीनतम पोर्टफोलियो"
+  },
+  "profile": {
+    "title": "प्रोफ़ाइल सेटिंग्स",
+    "personalInfo": "व्यक्तिगत जानकारी",
+    "firstName": "पहला नाम",
+    "lastName": "अंतिम नाम",
+    "email": "ईमेल",
+    "bio": "जीवनी",
+    "phone": "फ़ोन",
+    "preferences": "प्राथमिकताएँ",
+    "notifications": "ईमेल सूचनाएँ",
+    "language": "पसंदीदा भाषा",
+    "theme": "थीम प्राथमिकता",
+    "save": "परिवर्तन सहेजें",
+    "cancel": "रद्द करें",
+    "saved": "प्रोफ़ाइल सफलतापूर्वक अपडेट हुई!"
+  },
+  "common": {
+    "loading": "लोड हो रहा है...",
+    "error": "एक त्रुटि हुई",
+    "success": "सफलता",
+    "save": "सहेजें",
+    "cancel": "रद्द करें",
+    "edit": "संपादित करें",
+    "delete": "मिटाएँ",
+    "close": "बंद करें"
+  },
+  "dashboardStudent": "छात्र डैशबोर्ड",
+  "dashboardFaculty": "संकाय डैशबोर्ड",
+  "dashboardAdmin": "व्यवस्थापक डैशबोर्ड",
+  "activities": "गतिविधियाँ",
+  "portfolio": "पोर्टफोलियो",
+  "analytics": "विश्लेषण",
+  "chat": "चैट",
+  "faculty": "संकाय"
+}
